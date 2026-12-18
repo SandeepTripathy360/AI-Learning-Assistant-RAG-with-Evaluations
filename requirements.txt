@@ -1,0 +1,14 @@
+langchain
+langchain-community
+langchain-openai
+langchain-huggingface
+torch==2.6.0
+langchain-text-splitters
+langgraph
+chromadb
+openai
+python-dotenv
+deepeval
+google-genai
+streamlit
+pypdf
